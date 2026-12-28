@@ -126,16 +126,16 @@
 
   // works: [image, title, guessed caption, width, height, work types]
   // work types come from the CV and use one fixed label set so works can be grouped later:
-  // BIM 설계 · BIM 관리 · 간섭 검토 · 라이브러리 · 교육 · 인허가 · 파사드
+  // BIM 설계 · BIM 관리 · 간섭 검토 · 라이브러리 · 교육 · 인허가 · 파사드 · 인테리어 · CDE
   const works = [
     ['unit-a-type', '송산그린시티', '타운하우스 · 입면', 1120, 1400, ['BIM 설계', '라이브러리', '교육']],
     ['house-852', '852 단독주택', '단독주택 · 입면', 1120, 1400, ['BIM 설계', '인허가']],
     ['ssm-two-tower', '서소문 오피스 빌딩 (2023)', '오피스 타워 · 입면', 1400, 1347, ['BIM 관리', '간섭 검토', '교육']],
     ['lg-unjung', '운중동 단독주택', '주택 · 단면', 1120, 1400, ['BIM 설계', '인허가', '파사드']],
     ['skbh2-elevation', 'SKBH2', 'ACC 협업 · 입면 상세', 1400, 714, ['BIM 설계', '라이브러리', '교육']],
-    ['nbt-uuu', 'NBT 어반팜', '지하 공간 · 분해 액소노메트릭', 1120, 1400, []],
+    ['nbt-uuu', '남부터미널 지하상가 리모델링', '인테리어', 1120, 1400, ['인테리어', '라이브러리']],
     ['ssm-south-facade', '서소문 오피스 빌딩 (2025)', '고층 오피스 · 남측 입면', 989, 1400, ['BIM 관리', '간섭 검토', '교육']],
-    ['os-zigsy-main', 'OS 공동주택', '공동주택 · 단지 단면 입면', 2400, 712, []]
+    ['os-zigsy-main', '공동주택 CDE', 'CDE', 2400, 712, ['CDE', '라이브러리']]
   ];
   const cap = (w) => (w[5] && w[5].length ? w[5].join(' · ') : w[2]);
   document.getElementById('works-list').innerHTML = works.map((wk, i) => {
