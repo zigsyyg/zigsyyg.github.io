@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ZIGSY 지그시</title>
+<meta name="description" content="지그시 — 건축과 BIM을 지그시 바라봅니다. 브라우저에서 바로 여는 IFC 뷰어 제공.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ZIGSY 지그시">
+<meta property="og:description" content="BIM Consulting / Management / Education">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="ZIGSY 홈">ZIGSY<i></i><small>지그시</small></a>
+  <nav>
+    <a href="#about" class="hide-s">About</a>
+    <a href="#works">Works</a>
+    <a href="https://zigsyyg.github.io/zigsy-bim-viewer/" target="_blank" rel="noopener">IFC Viewer</a>
+    <a href="#contact" class="hide-s">Contact</a>
+  </nav>
+</div></header>
+
+<main id="top">
+  <div class="wrap">
+    <div class="hero">
+      <div class="h-left"><h1>ZIGSY</h1><p class="tag">BIM Consulting / Management / Education</p></div>
+      <div class="h-right"><img class="wm" src="img/zigsy-wordmark.png" alt="지그시" width="399" height="149">
+      <p class="lead"><b>오래 바라볼수록 보이는 공간을 만듭니다.</b>
+      지그시는 도면과 모델을 천천히, 끝까지 들여다봅니다. 사람이 머무는 방식을 이해하고, 그것을 정확한 BIM 데이터와 담백한 공간으로 옮깁니다.</p></div>
+    </div>
+  </div>
+  <figure class="hero-img" aria-label="대표 이미지 자리"><svg id="heroArt" viewBox="0 0 1200 360" stroke-width="1"></svg></figure>
+
+  <section id="about"><div class="wrap">
+    <div class="sec-h"><h2>About</h2><p>지그시 / ZIGSY</p></div>
+    <div class="about">
+      <div><h3>지그시는<br>건축과 BIM 사이에 있습니다.</h3></div>
+      <div>
+        <p class="txt">‘지그시’는 조용히, 그러나 오래 힘주어 바라본다는 뜻입니다. 우리는 건축을 단순한 형태가 아니라 그 안에서 살아갈 사람의 이야기로 봅니다. 설계의 의도가 시공까지 흐트러지지 않도록, 모델 한 줄 한 줄을 지그시 살핍니다.</p>
+        <div class="svc" id="svc"></div>
+      </div>
+    </div>
+    <div class="person">
+      <div><h3>김연관<br><span>KIM YEON GWAN</span></h3><p class="role">CEO / BIM Manager, ZIGSY<br>BIM설계 소장 · Director of BIM Design, <a href="https://www.420-architects.com/">420건축사사무소</a></p></div>
+    </div>
+  </div></section>
+
+  <section id="works" style="padding-top:0"><div class="wrap">
+    <div class="sec-h"><h2>Works</h2><p>작업</p></div>
+    <div class="works" id="works-list"></div>
+    <dialog id="lb"><img id="lbImg" alt=""><p id="lbCap"></p><button type="button" id="lbClose" aria-label="닫기">닫기</button></dialog>
+  </div></section>
+
+  <section class="band" id="viewer"><div class="wrap">
+    <div>
+      <h2>IFC Viewer</h2>
+      <p>IFC 파일을 끌어다 놓으면 바로 3D로 열립니다. 설치도, 회원가입도 필요 없습니다. 파일은 서버로 올라가지 않고 내 컴퓨터의 브라우저 안에서만 열립니다.</p>
+      <ul>
+        <li>IFC2x3 · IFC4 모델 열기</li>
+        <li>요소 클릭으로 속성 · 속성세트 확인</li>
+        <li>단면 박스 · 1인칭 걷기 모드</li>
+      </ul>
+      <a class="btn" href="https://zigsyyg.github.io/zigsy-bim-viewer/" target="_blank" rel="noopener">뷰어 열기 →</a>
+    </div>
+    <figure aria-label="뷰어 화면 예시"><svg id="bandArt" viewBox="0 0 600 410" stroke-width="1"></svg></figure>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="sec-h"><h2>Contact</h2><p>연락처</p></div>
+    <div class="contact">
+      <div><small>Email</small><b><a href="mailto:zigsy.yg@gmail.com">zigsy.yg@gmail.com</a></b></div>
+      <div><small>Office</small><b>420건축사사무소</b><small>서울시 성동구 성덕정1길 1, 3층</small><a class="ext" href="https://www.420-architects.com/">www.420-architects.com ↗</a></div>
+      <div><small>Services</small><b>BIM Consulting · Management · Education</b></div>
+    </div>
+  </div></section>
+</main>
+
+<footer><div class="wrap"><span>© ZIGSY 지그시</span><span>IFC Viewer powered by web-ifc · three.js</span></div></footer>
+
+<script>
+{
+  const svc = [
+    ['BIM Consulting', 'BIM 도입 전략 · 수행계획(BEP) 수립'],
+    ['BIM Design', '기획부터 실시설계까지 BIM으로'],
+    ['BIM Modeling', 'Revit 기반 건축·구조 모델'],
+    ['BIM Coordination', '간섭 검토와 IFC 협업'],
+    ['Construction Simulation', '4D 공정 시뮬레이션과 시공 순서 검토'],
+    ['As-built BIM', '현장 변경을 반영한 As-built 모델'],
+    ['FM Model', '유지관리용 정보 모델 · COBie 데이터'],
+    ['Automation', 'Dynamo · 스크립트로 반복 작업 줄이기'],
+    ['BIM Education', '실무자를 위한 Revit · BIM 교육']
+  ];
+  document.getElementById('svc').innerHTML = svc.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+  // isometric helpers (viewer band art)
+  const c = Math.cos(Math.PI / 6), s = 0.5;
+  const P = (x, y, z, ox, oy, k) => [ox + (x - y) * c * k, oy + (x + y) * s * k - z * k];
+  const line = (a, b) => `<line x1="${a[0].toFixed(1)}" y1="${a[1].toFixed(1)}" x2="${b[0].toFixed(1)}" y2="${b[1].toFixed(1)}"/>`;
+  function box(x, y, z, w, d, h, o, floors) {
+    const p = (a, b, cc) => P(x + a, y + b, z + cc, ...o);
+    let out = '';
+    const top = [p(0, 0, h), p(w, 0, h), p(w, d, h), p(0, d, h)];
+    for (let i = 0; i < 4; i++) out += line(top[i], top[(i + 1) % 4]);
+    out += line(p(0, d, 0), p(w, d, 0)) + line(p(w, 0, 0), p(w, d, 0));
+    out += line(p(0, d, 0), p(0, d, h)) + line(p(w, d, 0), p(w, d, h)) + line(p(w, 0, 0), p(w, 0, h));
+    for (let f = 1; f < floors; f++) {
+      const zz = h * f / floors;
+      out += `<g opacity=".45">${line(p(0, d, zz), p(w, d, zz))}${line(p(w, 0, zz), p(w, d, zz))}</g>`;
+    }
+    return out;
+  }
+
+  // hero placeholder line drawing (to be replaced by the main image)
+  {
+    const o = [600, 120, 18];
+    let art = '';
+    for (let i = -4; i <= 16; i++) art += `<g opacity=".15">${line(P(i, -4, 0, ...o), P(i, 16, 0, ...o))}${line(P(-4, i, 0, ...o), P(16, i, 0, ...o))}</g>`;
+    art += box(0, 0, 0, 6, 4, 3.2, o, 4) + box(6, 0, 0, 3, 4, 6.4, o, 8) + box(0, 4, 0, 9, 4, 1.6, o, 2) + box(1, 4.6, 1.6, 4, 2.8, 1.6, o, 2);
+    document.getElementById('heroArt').innerHTML = art;
+  }
+
+  // works: [image, title, kind, width, height]
+  const works = [
+    ['unit-a-type', '단위세대 A-Type 확장형', '타운하우스 · 입면', 1120, 1400],
+    ['house-852', '852 House', '단독주택 · 입면', 1120, 1400],
+    ['ssm-two-tower', 'SSM Two Tower', '오피스 타워 · 입면', 1400, 1347],
+    ['lg-unjung', 'LG Unjung Project', '주택 · 단면', 1120, 1400],
+    ['skbh2-elevation', 'SKBH2 Phase 2', 'ACC 협업 · 입면 상세', 1400, 714],
+    ['nbt-uuu', 'NBT UUU Displace Model', '지하 공간 · 분해 액소노메트릭', 1120, 1400],
+    ['ssm-south-facade', 'SSM South Facade', '고층 오피스 · 남측 입면', 989, 1400],
+    ['os-zigsy-main', 'OS 공동주택 단지', '공동주택 · 단지 단면 입면', 2400, 712]
+  ];
+  document.getElementById('works-list').innerHTML = works.map(([f, t, m, w, h], i) =>
+    `<article class="work"><button type="button" class="ph" data-i="${i}" aria-label="${t} 크게 보기"><img src="img/${f}.jpg" alt="${t} — ${m}" width="${w}" height="${h}" loading="lazy"></button><h3>${t}</h3><p>${m}</p></article>`).join('');
+  const lb = document.getElementById('lb');
+  document.getElementById('works-list').addEventListener('click', e => {
+    const b = e.target.closest('.ph'); if (!b) return;
+    const [f, t, m] = works[b.dataset.i];
+    document.getElementById('lbImg').src = `img/${f}.jpg`;
+    document.getElementById('lbImg').alt = t;
+    document.getElementById('lbCap').textContent = `${t} — ${m}`;
+    lb.showModal();
+  });
+  document.getElementById('lbClose').addEventListener('click', () => lb.close());
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+
+  // viewer band art: window chrome + model
+  const ob = [330, 120, 20];
+  let v = `<rect x="20" y="20" width="560" height="370" stroke="#555"/><line x1="20" y1="48" x2="580" y2="48" stroke="#555"/><rect x="20" y="48" width="120" height="342" stroke="#444"/>`;
+  for (let i = 0; i < 7; i++) v += `<line x1="34" y1="${74 + i * 24}" x2="${80 + (i * 37 % 45)}" y2="${74 + i * 24}" stroke="#666"/>`;
+  v += box(0, 0, 0, 6, 4, 5, ob, 5) + box(6, 0, 0, 3, 4, 3, ob, 3);
+  v += `<g stroke="#c8372d" stroke-width="1.5">${box(6, 0, 0, 3, 4, 3, ob, 1)}</g>`;
+  document.getElementById('bandArt').innerHTML = v;
+}
+</script>
+</body>
+</html>
